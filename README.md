@@ -1,46 +1,72 @@
+<h1 align="center">Hi everyone, I'm pront — nice to meet you! 😄</h1>
 
+<p align="center">
+  Code · Reading · Building — <em>"Even a half-understanding is worth recording."</em>
+</p>
 
-<!--
-**Pronting/Pronting** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://pront.site"><img src="https://img.shields.io/badge/Blog-pront.site-2ea44f?style=flat-square&logo=astro&logoColor=white" alt="Blog" /></a>
+  <a href="https://www.cnblogs.com/pronting"><img src="https://img.shields.io/badge/CNBlogs-pronting-00599C?style=flat-square&logo=rss&logoColor=white" alt="CNBlogs" /></a>
+  <a href="mailto:realpront@outlook.com"><img src="https://img.shields.io/badge/Email-realpront%40outlook.com-0078D4?style=flat-square" alt="Email" /></a>
+</p>
 
-Here are some ideas to get you started:
+### 👋 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Software Engineer focused on **AI Agent development**, **Java / Go backend engineering**, and **cloud-native infrastructure**
+- 🔭 Exploring **AI Agent Harness Engineering**, **RAG architectures**, and **high-performance data & distributed systems**
+- 📝 Writing engineering notes, debugging retrospectives, and reading logs at [Logos](https://pront.site) and [CNBlogs](https://www.cnblogs.com/pronting)
+- 🌱 Maintaining open-source tools & skills across AI workflows, productivity, and full-stack engineering
+- 📫 Reach me at [realpront@outlook.com](mailto:realpront@outlook.com)
 
-<h1 align="center"> Hi everyone, i'm pront, nice to neet you 😄</h1>
+### 🛠️ Tech Stack & Tools
 
-#### Commonly used languages
+[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=java,python,js,vue,go,spring,git,mysql,postgresql,redis,clickhouse,docker,kubernetes,linux&perline=7)](https://go-skill-icons.vercel.app)
 
-[![My Skills](https://skillicons.dev/icons?i=java,python,js,vue)](https://skillicons.dev)
+> **Languages, Frameworks & VCS:** Java · Python · JavaScript · Vue · Go · Spring · Git  
+> **Data, Containers & OS:** MySQL · PostgreSQL · Redis · ClickHouse · Docker · Kubernetes · Linux
 
+### 🚀 Open-Source Projects
 
+#### Projects I Built & Maintain
+- **[chat-skills](https://github.com/Pronting/chat-skills)** `AI Skill` — Interdisciplinary algorithm-driven AgentSkill for analyzing interpersonal interactions across 10 domains
+- **[EverythingRAG](https://github.com/Pronting/EverythingRAG)** `Python · RAG` — Local-first RAG Q&A framework for Markdown documents and images with an interactive WebUI
+- **[harness-hub](https://github.com/Pronting/harness-hub)** `AI Harness` — Curated open-source AI Agent Harness hub collecting skills, plugins, and workflows
+- **[eisenhower](https://github.com/Pronting/eisenhower)** `TypeScript · Python` — Lightweight Eisenhower Matrix task management platform with multi-channel notifications (email / webhook / SMS)
+- **[mallchat](https://github.com/Pronting/mallchat)** `Java · Netty` — WebSocket-based IM & e-commerce backend supporting WeChat QR login, rich media chat, offline push, and read receipts
+- **[Logos-template](https://github.com/Pronting/Logos-template)** `Astro` — Minimalist, multi-device personal blog framework powering [pront.site](https://pront.site)
+- **[DataStructureAndAlgorithm](https://github.com/Pronting/DataStructureAndAlgorithm)** `Java · Algorithms` — Competitive programming and algorithm notes (Codeforces, LeetCode, Luogu, AcWing)
 
-#### My open-source project
-* [eisenhower](https://github.com/Pronting/eisenhower) Lightweight task push system, compatible with multiple devices   
-* [mallchat](https://github.com/Pronting/mallchat) A web-based IM system that supports common features
+#### Projects I Contribute To
+- **[Agent-Sentinel](https://github.com/if5561/Agent-Sentinel)** `AIOps · LangGraph` — AIOps alert diagnosis & monitoring system integrating Grafana, Prometheus, Aliyun Monitor, Milvus, and Lark/Feishu notifications
 
+### 📊 GitHub Stats
 
-#### Open-source projects I participate in
-* [Agent-Sentinel](https://github.com/if5561/Agent-Sentinel) An agent monitoring system that pushes messages to Lark.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Pronting&show_icons=true&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Pronting&show_icons=true" />
+    <img height="175" alt="pront's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Pronting&show_icons=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pronting&layout=compact&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pronting&layout=compact" />
+    <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pronting&layout=compact" />
+  </picture>
+</p>
 
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pronting&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Pronting" />
+      <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Pronting" />
+    </picture>
+  </a>
+</p>
 
-#### history
+### 🌐 Sites & Contact
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Pronting)](https://git.io/streak-stats)
-
-
-#### my site
-* [Logos](https://pront.site) My Blog websites
-* [ishwe](http://106.53.173.60:8080/) Vibe Coding mini-project online experience link
-
-
-#### contact me
-realpront@outlook.com
+- **[Logos](https://pront.site)** — Personal Blog (*Code · Reading · Building*)
+- **[CNBlogs](https://www.cnblogs.com/pronting)** — Engineering retrospectives & technical articles
+- **[ishwe](http://106.53.173.60:8080/)** — Vibe Coding mini-project live preview
+- **Email**: [realpront@outlook.com](mailto:realpront@outlook.com)
